@@ -20,7 +20,7 @@ His roots are in feature films, pop records, voice casting and live concerts. Hi
 - Earlier: radio production engineer at Gulf News Broadcasting, Dubai (2008 to 2009); ringtones for early mobile phones at FirstLight, Dubai (2004 to 2005), including vibration patterns that followed the bass line.
 
 ## Selected projects
-- 2015: co-produced an early immersive choral recording at United Recording with Audeze CEO Sankar Thiagasamudram. Listed on his site as a failure.
+- 2015: co-produced an early immersive choral recording at United Recording with Audeze CEO Sankar Thiagasamudram, an early attempt at music for head-tracked spatial audio. Listed on his site as a failure.
 - 2014: built a Kyma patch, with Kyma designer Carla Scaletti and Continuum inventor Lippold Haken, so A.R. Rahman could play a recorded singer's voice on a Haken Continuum.
 - 2014: connected Leap Motion to Pro Tools so each finger controlled its own track.
 - 2010: engineered A.R. Rahman's room so he could compose in 5.1 surround, playing sampled instruments in 5.1 from an iPad through a Kyma patch.
