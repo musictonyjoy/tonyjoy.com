@@ -1,19 +1,19 @@
 # Tony Joy
 
-> Tony Joy works alongside the teams building creative technology. He gets under the hood of their tools, weaves them into the workflows of professionals who make films, music and games, then tells those teams what's good, bad and ugly. Former VP at Sound Particles, built Avid's first Immersive Audio Lab, and technology advisor to A.R. Rahman since 2007. Based in Los Angeles.
+> Tony Joy puts AI and audio tools in the hands of professionals who make films, music and games, through evangelism, partnerships and creative workflow design. He gets under the hood of new tools, weaves them into real workflows, then tells the teams building them what's good, bad and ugly. Former VP at Sound Particles, built Avid's first Immersive Audio Lab, and technology advisor to A.R. Rahman since 2007. Based in Los Angeles.
 
-His roots are in feature films, pop records, voice casting and live concerts. His work today is product evangelism, product strategy and AI.
+His roots are in feature films, pop records, voice casting and live concerts. His work today is evangelism, partnerships and AI.
 
 ## What he does now
-- Technology: product evangelism, product strategy, prompt engineering, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
+- What he does: creative workflow design, artist and enterprise partnerships, go-to-market and hands-on evangelism. Also: product strategy, prompt engineering, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
 - AI testing: puts generative audio tools (ElevenLabs, Suno, AceForge, Magenta, Google Flow) through real-world production scenarios, and tries to break them.
 - AI toolkit: works daily with Claude, Gemini, Mistral and ChatGPT, plus coding agents in Cursor and Antigravity. With their help, he runs open models such as Llama and Gemma locally through Ollama.
 - Builds audio plugins with AI coding agents; published one during his 2026 residency with Google's Flow Music Sessions (Cohort 2).
 - Exploring what quantum measurement could mean for audio production tools, and for how we perceive music (music cognition).
 
 ## Experience
-- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked on B2C creator tools (Sound Particles 3, Beat Panner) and a legally cleared B2B audio dataset for AI developers.
-- Avid (2018 to 2022): Pro Audio Solutions Specialist. Designed, built and ran Avid's first Immersive Audio Lab, a Dolby Atmos room in Los Angeles where post-production and music workflows for Pro Tools were developed and tested. Brokered the partnerships with Harman, Auralex and others that equipped it; about two years later Avid headquarters built a second room modeled on it.
+- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Evangelized those tools hands-on through workshops, demos and panels on audio and music workflows, including generative AI. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked across both markets: B2C creative tools (Sound Particles 3, Beat Panner) and a legally cleared B2B audio dataset for AI developers.
+- Avid (2018 to 2022): Pro Audio Solutions Specialist. Shaped, tested and evangelized post-production and music workflows for Pro Tools from Avid's first Immersive Audio Lab, a Dolby Atmos room in Los Angeles he designed, built and ran. Brokered the partnerships with Harman, Auralex and others that equipped it; about two years later Avid headquarters built a second room modeled on it.
 - A.R. Rahman (2007 to present): technology advisor. Ran his Los Angeles studio for eight years, engineering songs and scoring sessions for Hollywood and Bollywood films. Still filters which new tools reach his creative process and designs the workflows around them.
 - Live: designed and deployed A.R. Rahman's performance rig at TED 2016; front of house engineer for Vidya Vox's live shows, 2017 to 2019 (US, India, South Africa, Hong Kong).
 - Earlier: radio production engineer at Gulf News Broadcasting, Dubai (2008 to 2009); ringtones for early mobile phones at FirstLight, Dubai (2004 to 2005), including vibration patterns that followed the bass line.
