@@ -5,7 +5,7 @@
 His roots are in feature films, pop records, voice casting and live concerts. His work today is evangelism, partnerships and AI.
 
 ## What he does now
-- Core work: creative workflow design, artist and enterprise partnerships, go-to-market and hands-on evangelism.
+- Core work: hands-on evangelism, go-to-market, artist and enterprise partnerships and creative workflow design.
 - Also skilled in: product strategy, prompt engineering, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
 - AI testing: puts generative audio tools (ElevenLabs, Suno, AceForge, Magenta, Google Flow) through real-world production scenarios, and tries to break them.
 - AI toolkit: works daily with Claude, Gemini, Mistral and ChatGPT, plus coding agents in Cursor and Antigravity. With their help, he runs open models such as Llama and Gemma locally through Ollama.
@@ -13,7 +13,7 @@ His roots are in feature films, pop records, voice casting and live concerts. Hi
 - Exploring what quantum measurement could mean for audio production tools, and for how we perceive music (music cognition).
 
 ## Experience
-- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Evangelized those tools hands-on through workshops, demos and panels on audio and music workflows, including generative AI. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked across both markets: B2C creative tools (Sound Particles 3, Beat Panner) and a legally cleared B2B audio dataset for AI developers.
+- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Evangelized those tools hands-on through workshops, demos and panels on post-production and music workflows. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked across both markets: B2C creative tools (Sound Particles 3, Beat Panner) and a legally cleared B2B audio dataset for AI developers.
 - Avid (2018 to 2022): Pro Audio Solutions Specialist. Shaped, tested and evangelized post-production and music workflows for Pro Tools from Avid's first Immersive Audio Lab, a Dolby Atmos room in Los Angeles he designed, built and ran. Brokered the partnerships with Harman, Auralex and others that equipped it; about two years later Avid headquarters built a second room modeled on it.
 - A.R. Rahman (2007 to present): technology advisor. Ran his Los Angeles studio for eight years, engineering songs and scoring sessions for Hollywood and Bollywood films. Still filters which new tools reach his creative process and designs the workflows around them.
 - Live: designed and deployed A.R. Rahman's performance rig at TED 2016; front of house engineer for Vidya Vox's live shows, 2017 to 2019 (US, India, South Africa, Hong Kong).
