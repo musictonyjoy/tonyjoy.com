@@ -5,7 +5,8 @@
 His roots are in feature films, pop records, voice casting and live concerts. His work today is evangelism, partnerships and AI.
 
 ## What he does now
-- What he does: creative workflow design, artist and enterprise partnerships, go-to-market and hands-on evangelism. Also: product strategy, prompt engineering, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
+- Core work: creative workflow design, artist and enterprise partnerships, go-to-market and hands-on evangelism.
+- Also skilled in: product strategy, prompt engineering, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
 - AI testing: puts generative audio tools (ElevenLabs, Suno, AceForge, Magenta, Google Flow) through real-world production scenarios, and tries to break them.
 - AI toolkit: works daily with Claude, Gemini, Mistral and ChatGPT, plus coding agents in Cursor and Antigravity. With their help, he runs open models such as Llama and Gemma locally through Ollama.
 - Builds audio plugins with AI coding agents; published one during his 2026 residency with Google's Flow Music Sessions (Cohort 2).
@@ -35,7 +36,8 @@ His roots are in feature films, pop records, voice casting and live concerts. Hi
 - [Website](https://www.tonyjoy.com/): full profile
 - [Work](https://www.tonyjoy.com/#work): roles at Sound Particles, Avid and with A.R. Rahman
 - [Built](https://www.tonyjoy.com/#built): projects and experiments, 2004 to now
-- [Credits](https://www.tonyjoy.com/#screen): full film, music and live credits
+- [Roots](https://www.tonyjoy.com/#screen): film, music and live credits, Hollywood, Bollywood and beyond
+- [Music](https://www.tonyjoy.com/#listen): a playlist of songs he worked on
 - [LinkedIn](https://www.linkedin.com/in/music-tonyjoy/)
 - [IMDb](https://www.imdb.com/name/nm5068645/)
 - Contact: music (at) tonyjoy.com
