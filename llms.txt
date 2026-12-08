@@ -1,23 +1,23 @@
 # Tony Joy
 
-> Tony Joy puts AI and audio tools in the hands of professionals, through evangelism, partnerships and creative workflow design. He gets under the hood of new tools, weaves them into the workflows of people who make feature films, music and games worldwide, then tells the teams building them what's good, bad and ugly. Former VP at Sound Particles, built Avid's first Immersive Audio Lab, and technology advisor to A.R. Rahman since 2007. Based in Los Angeles.
+> Tony Joy puts AI and audio tools in the hands of professionals, through evangelism, partnerships and creative workflow design. He gets under the hood of new tools, weaves them into the workflows of people who make feature films, music and games worldwide, then tells the teams building them what's good, bad and ugly. Former VP at Sound Particles. Built Avid's first Immersive Audio Lab. Engineering and technology advisor to A.R. Rahman since 2007. Based in Los Angeles.
 
 His roots are in feature films, pop records, voice casting and live concerts. His work today is evangelism, partnerships and AI. In AI company terms, that is forward deployed creative work: putting new tools into the production workflows of film, music and game teams, training them, and feeding back to the teams that build the tools.
 
 ## What he does now
 - Core work: evangelism through workshops, demos and panels; go-to-market; artist and enterprise partnerships; creative workflow design.
 - Also skilled in: product strategy, prompt engineering, voice casting and direction, AI audio datasets, audio workstations and plugins, spatial audio, binaural and Dolby Atmos.
-- AI testing: puts generative audio tools (ElevenLabs, Suno, AceForge, Magenta, Google Flow) through real-world production scenarios, and tries to break them.
-- AI toolkit: works daily with Claude, Gemini, Mistral and ChatGPT, plus coding agents in Cursor and Antigravity. With their help, he runs open models such as Llama and Gemma locally through Ollama.
+- AI testing: puts generative audio tools (ElevenLabs, Suno, Moises, AceForge, Google Magenta, Google Flow and Flow Music) through real-world production scenarios, and tries to break them.
+- AI toolkit: works daily with Claude, Gemini, Mistral and ChatGPT, plus coding agents in Cursor and Antigravity. With Claude driving, he runs open models such as Mistral Small, Qwen and gpt-oss locally through Ollama.
 - Builds audio plugins with AI coding agents; published one during his 2026 residency with Google's Flow Music Sessions (Cohort 2).
 - Exploring what quantum measurement could mean for audio production tools, and for how we perceive music (music cognition).
 
 ## Experience
-- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Evangelized those tools hands-on through workshops, demos and panels on post-production and music workflows. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked across both markets: B2C creative tools (Sound Particles 3, Beat Panner) and a legally cleared B2B audio dataset for AI developers.
+- Sound Particles (2022 to 2026): VP, Business Development and Creative Services. The global link between engineering and product teams and the people using their tools. Evangelized those tools hands-on through workshops, demos, panels and webinars on post-production and music workflows. On customer calls, worked as a fractional team member, fitting the tools into each team's workflow, from film to games. Built partnerships with executives at global technology companies and leading resellers, and relationships with artists and engineers. Worked across both markets: B2C creative tools (Sound Particles 3, Beat Panner) and custom, legally cleared B2B audio datasets for AI developers.
 - Avid (2018 to 2022): Pro Audio Solutions Specialist. Shaped, tested and evangelized post-production and music workflows for Pro Tools from Avid's first Immersive Audio Lab, a Dolby Atmos room in Los Angeles he designed, built and ran. Brokered the partnerships with Harman, Auralex and others that equipped it; about two years later Avid headquarters built a second room modeled on it.
-- A.R. Rahman (2007 to present): technology advisor. Ran his Los Angeles studio for eight years, engineering songs and scoring sessions for Hollywood and Bollywood films. Still filters which new tools reach his creative process and designs the workflows around them.
-- Live: designed and deployed A.R. Rahman's performance rig at TED 2016; front of house engineer for Vidya Vox's live shows, 2017 to 2019 (US, India, South Africa, Hong Kong).
-- Earlier: radio production engineer at Gulf News Broadcasting, Dubai (2008 to 2009); ringtones for early mobile phones at FirstLight, Dubai (2004 to 2005), including vibration patterns that followed the bass line.
+- A.R. Rahman (2007 to present): engineering and technology advisor. Ran his Los Angeles studio for eight years, engineering songs and scoring sessions for Hollywood and Bollywood films. Still filters which new tools reach his creative process and designs the workflows around them.
+- Live: designed and deployed A.R. Rahman's performance rig at TED 2016; front of house engineer for Vidya Vox's live shows, 2017 to 2019 (US, Canada, India, South Africa, Mauritius, Hong Kong).
+- Earlier: radio production engineer at Gulf News Broadcasting, Dubai (2008 to 2009); ringtones for early mobile phones at First Light FZ-LLC, Dubai (2004 to 2005), including vibration patterns that followed the bass line.
 
 ## Selected projects
 - 2015: co-produced an early immersive choral recording at United Recording with Audeze CEO Sankar Thiagasamudram, an early attempt at music for head-tracked spatial audio. Listed on his site as a failure.
@@ -27,7 +27,7 @@ His roots are in feature films, pop records, voice casting and live concerts. Hi
 
 ## Credits and recognition
 - 25+ film credits on IMDb across Hollywood and Bollywood, 250+ songs, 750+ radio commercials, 1,000+ ringtones.
-- Cast and directed English voiceover for 750+ radio commercials; directed vocalists in English, Hindi, Tamil and Brazilian Portuguese.
+- Recorded voiceovers, string sections, percussion and choirs. Cast and directed English voiceover for 750+ radio commercials; directed vocalists in English, Hindi, Tamil and Brazilian Portuguese.
 - Films include Momentum Generation (music scoring mixer), Pelé (music engineer), The Hundred-Foot Journey (additional scoring), Million Dollar Arm (assistant music scoring mixer and engineer), People Like Us, Raanjhanaa, Highway, Jab Tak Hai Jaan and Rockstar (sound engineer).
 - Sports Emmy nominee, 2019 (shared): Outstanding Music Composition/Direction/Lyrics, Momentum Generation.
 - Memberships: Recording Academy (voting member, Grammy Awards); Audio Engineering Society, AES (associate member); Motion Picture Sound Editors, MPSE (affiliate member).
@@ -38,7 +38,8 @@ His roots are in feature films, pop records, voice casting and live concerts. Hi
 - [Work](https://www.tonyjoy.com/#work): roles at Sound Particles, Avid and with A.R. Rahman
 - [Built](https://www.tonyjoy.com/#built): projects and experiments, 2004 to now
 - [Roots](https://www.tonyjoy.com/#screen): film, music and live credits, Hollywood, Bollywood and beyond
-- [Music](https://www.tonyjoy.com/#listen): a playlist of songs he worked on
+- Songs and film music he worked on with A.R. Rahman: [Apple Music](https://music.apple.com/us/playlist/music-engineering-portfolio-tony-joy/pl.u-Zmblxd1CZpMNgm), [Spotify](https://open.spotify.com/playlist/5hFJJRtEdsEnwo2dcv043J)
+- Radio commercials he produced at Gulf News Broadcasting, a sample: [SoundCloud](https://soundcloud.com/tony-joy-116447150/sets/tony_joy_portfolio/s-WcTJvhRZxiG)
 - [LinkedIn](https://www.linkedin.com/in/music-tonyjoy/)
 - [IMDb](https://www.imdb.com/name/nm5068645/)
 - Contact: music (at) tonyjoy.com
